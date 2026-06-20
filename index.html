@@ -4,307 +4,427 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Nihelesh M U | Portfolio</title>
+    <title>Nihelesh M U | Software Developer</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <nav class="navbar navbar-expand-lg fixed-top">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
         <div class="container">
-            <a class="navbar-brand" href="#">Nihelesh</a>
-
+            <a class="navbar-brand" href="#">N<span class="brand-dot">.</span></a>
             <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
-
             <div class="collapse navbar-collapse" id="menu">
-                <div class="navbar-nav ms-auto">
+                <div class="navbar-nav ms-auto align-items-lg-center">
                     <a class="nav-link" href="#home">Home</a>
                     <a class="nav-link" href="#about">About</a>
                     <a class="nav-link" href="#skills">Skills</a>
                     <a class="nav-link" href="#experience">Experience</a>
                     <a class="nav-link" href="#projects">Projects</a>
-                    <a class="nav-link" href="#contact">Contact</a>
+                    <a class="nav-link nav-cta" href="#contact">Contact</a>
                 </div>
             </div>
         </div>
     </nav>
 
 
+    <!-- Hero -->
     <section id="home" class="hero">
+        <div class="hero-bg-grid"></div>
         <div class="container">
-            <div class="hero-content">
+            <div class="hero-layout">
 
-                <div>
-                    <h5>Hello, I'm</h5>
-                    <h1>Nihelesh M U</h1>
-                    <h2>Software Developer</h2>
-
-                    <p>
-                        Computer Science Engineering student passionate about
-                        Data Structures, scalable software development,
-                        problem solving and AI-powered applications.
+                <div class="hero-text">
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        Available for opportunities
+                    </div>
+                    <h1>
+                        <span class="name-line">Nihelesh M U</span>
+                    </h1>
+                    <h2 class="hero-role">
+                        <span class="role-prefix">// </span><span id="typed-role">Software Developer</span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Computer Science Engineering student building intelligent, scalable software.
+                        Focused on Data Structures, full-stack development, and AI-powered applications
+                        that solve real problems.
                     </p>
-
-                    <a href="Nihelesh Resume.pdf" download class="btn btn-light">
-                        <i class="bi bi-download"></i> Download Resume
-                    </a>
-
-                    <a href="https://github.com/Nihelesh" class="btn btn-outline-light">
-                        <i class="bi bi-github"></i> Github
-                    </a>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-num">350<span class="stat-plus">+</span></span>
+                            <span class="stat-label">LeetCode<br>Problems</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num">8.63</span>
+                            <span class="stat-label">CGPA<br>Score</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num">3</span>
+                            <span class="stat-label">AI / ML<br>Projects</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="Nihelesh Resume.pdf" download class="btn-primary-custom">
+                            <i class="bi bi-download"></i> Download Resume
+                        </a>
+                        <a href="https://github.com/Nihelesh" target="_blank" class="btn-outline-custom">
+                            <i class="bi bi-github"></i> GitHub
+                        </a>
+                    </div>
                 </div>
 
-                <div class="code-circle">
-                    &lt;/&gt;
+                <div class="hero-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-bar">
+                            <span class="t-dot red"></span>
+                            <span class="t-dot yellow"></span>
+                            <span class="t-dot green"></span>
+                            <span class="t-title">nihelesh.sh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="t-line"><span class="t-prompt">~</span> <span class="t-cmd">cat profile.json</span></div>
+                            <div class="t-line t-output">{</div>
+                            <div class="t-line t-output">&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Nihelesh M U"</span>,</div>
+                            <div class="t-line t-output">&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"SDE / AI Engineer"</span>,</div>
+                            <div class="t-line t-output">&nbsp;&nbsp;<span class="t-key">"stack"</span>: [</div>
+                            <div class="t-line t-output">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"Java"</span>, <span class="t-val">"Python"</span>, <span class="t-val">"ML"</span></div>
+                            <div class="t-line t-output">&nbsp;&nbsp;],</div>
+                            <div class="t-line t-output">&nbsp;&nbsp;<span class="t-key">"status"</span>: <span class="t-green">"open_to_work"</span></div>
+                            <div class="t-line t-output">}</div>
+                            <div class="t-line"><span class="t-prompt">~</span> <span class="t-cursor-blink">&#9608;</span></div>
+                        </div>
+                    </div>
                 </div>
 
             </div>
         </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
     </section>
 
 
-    <section id="about">
+    <!-- About -->
+    <section id="about" class="section-alt">
         <div class="container">
-
-            <h2 class="section-title">About Me</h2>
-
-            <div class="main-card">
-
-                <p>
-                    A driven Computer Science Engineering student with a strong
-                    foundation in Data Structures, Algorithms, programming and
-                    problem solving. Passionate about designing efficient
-                    solutions and building impactful software.
-                </p>
-
-
-                <div class="row mt-4">
-
-                    <div class="col-md-4">
-                        <div class="info-card">
-                            <h2>🎓</h2>
-                            <h5>Education</h5>
-                            <p>B.E Computer Science<br>CGPA : 8.63</p>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-4">
-                        <div class="info-card">
-                            <h2>💻</h2>
-                            <h5>Coding</h5>
-                            <p>350+ LeetCode Problems solved using Java</p>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-4">
-                        <div class="info-card">
-                            <h2>🚀</h2>
-                            <h5>Interest</h5>
-                            <p>SDE | AI Engineer | ML Engineer</p>
-                        </div>
-                    </div>
-
-                </div>
-
+            <div class="section-header reveal">
+                <span class="section-tag">01 &mdash; About</span>
+                <h2 class="section-title">Who I Am</h2>
             </div>
 
+            <div class="about-grid">
+                <div class="about-text-block reveal">
+                    <p class="about-lead">
+                        I'm a final-year Computer Science student who believes that great software starts
+                        with understanding the problem deeply &mdash; not just the syntax.
+                    </p>
+                    <p class="about-body">
+                        My foundation is strong in Data Structures and Algorithms (350+ problems on LeetCode),
+                        and I bring that rigour into every project I build. Whether it's training neural networks
+                        to detect plant diseases at 95.8% accuracy or engineering NLP pipelines over 300K+ reviews,
+                        I look for the places where CS fundamentals and modern AI meet.
+                    </p>
+                    <p class="about-body">
+                        I'm actively looking for opportunities in software engineering and AI/ML roles where
+                        I can contribute from day one and keep growing fast.
+                    </p>
+                </div>
+
+                <div class="about-cards">
+                    <div class="about-card reveal">
+                        <div class="about-card-icon">&#127891;</div>
+                        <h5>Education</h5>
+                        <p>B.E. Computer Science Engineering</p>
+                        <strong>CGPA 8.63</strong>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="about-card-icon">&#128187;</div>
+                        <h5>Problem Solving</h5>
+                        <p>Consistent LeetCode practice in Java</p>
+                        <strong>350+ Problems Solved</strong>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="about-card-icon">&#127919;</div>
+                        <h5>Target Roles</h5>
+                        <p>Seeking full-time positions in</p>
+                        <strong>SDE &middot; AI Engineer &middot; ML Engineer</strong>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="about-card-icon">&#127760;</div>
+                        <h5>Location</h5>
+                        <p>Based in Tamil Nadu, India</p>
+                        <strong>Open to Remote &amp; Relocate</strong>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
 
+    <!-- Skills -->
     <section id="skills">
         <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">02 &mdash; Skills</span>
+                <h2 class="section-title">Technical Stack</h2>
+            </div>
 
-            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
 
-            <div class="row">
-
-                <div class="col-md-4 mb-4">
-                    <div class="skill-category">
+                <div class="skill-card reveal">
+                    <div class="skill-card-top">
                         <i class="bi bi-code-slash"></i>
-                        <h4>Programming Languages</h4>
-                        <p>Java, Python, SQL</p>
+                        <h4>Languages</h4>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Java</span><span>Python</span><span>SQL</span>
                     </div>
                 </div>
 
-
-                <div class="col-md-4 mb-4">
-                    <div class="skill-category">
+                <div class="skill-card reveal">
+                    <div class="skill-card-top">
                         <i class="bi bi-cpu"></i>
                         <h4>Core CS</h4>
-                        <p>DSA, OOPS, DBMS, OS, Computer Networks</p>
+                    </div>
+                    <div class="skill-tags">
+                        <span>DSA</span><span>OOP</span><span>DBMS</span><span>OS</span><span>Networks</span>
                     </div>
                 </div>
 
-
-                <div class="col-md-4 mb-4">
-                    <div class="skill-category">
+                <div class="skill-card reveal">
+                    <div class="skill-card-top">
                         <i class="bi bi-window"></i>
                         <h4>Frontend</h4>
-                        <p>HTML, CSS, JavaScript, Bootstrap</p>
+                    </div>
+                    <div class="skill-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
                     </div>
                 </div>
 
-
-                <div class="col-md-4 mb-4">
-                    <div class="skill-category">
+                <div class="skill-card reveal">
+                    <div class="skill-card-top">
                         <i class="bi bi-robot"></i>
-                        <h4>ML Libraries</h4>
-                        <p>Pandas, NumPy, Scikit-learn</p>
+                        <h4>ML / AI</h4>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>YOLOv8</span>
                     </div>
                 </div>
 
-
-                <div class="col-md-4 mb-4">
-                    <div class="skill-category">
+                <div class="skill-card reveal">
+                    <div class="skill-card-top">
                         <i class="bi bi-bar-chart"></i>
                         <h4>Visualization</h4>
-                        <p>Matplotlib, Seaborn</p>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Matplotlib</span><span>Seaborn</span>
                     </div>
                 </div>
 
-
-                <div class="col-md-4 mb-4">
-                    <div class="skill-category">
+                <div class="skill-card reveal">
+                    <div class="skill-card-top">
                         <i class="bi bi-tools"></i>
                         <h4>Tools</h4>
-                        <p>GitHub, VS Code, Google Colab</p>
+                    </div>
+                    <div class="skill-tags">
+                        <span>GitHub</span><span>VS Code</span><span>Colab</span>
                     </div>
                 </div>
 
-
             </div>
-
         </div>
     </section>
 
 
-    <section id="experience">
-
+    <!-- Experience -->
+    <section id="experience" class="section-alt">
         <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">03 &mdash; Experience</span>
+                <h2 class="section-title">Where I've Worked</h2>
+            </div>
 
-            <h2 class="section-title">Experience</h2>
-
-            <div class="main-card">
-
-                <h3>Web Developer Intern</h3>
-
-                <h5>W3 App Developers | June 2025</h5>
-
-                <p>
-                    Worked on debugging and improving web interfaces using HTML,
-                    CSS and JavaScript. Enhanced UI responsiveness and gained
-                    software development lifecycle exposure.
-                </p>
-
+            <div class="exp-card reveal">
+                <div class="exp-left">
+                    <div class="exp-logo">W3</div>
+                    <div class="exp-line"></div>
+                </div>
+                <div class="exp-right">
+                    <div class="exp-meta">
+                        <span class="exp-date">June 2025</span>
+                        <span class="exp-badge">Internship</span>
+                    </div>
+                    <h3>Web Developer Intern</h3>
+                    <h5>W3 App Developers</h5>
+                    <p>
+                        Debugged and improved web interfaces using HTML, CSS, and JavaScript, with a focus
+                        on UI responsiveness across device sizes. Gained hands-on exposure to the software
+                        development lifecycle, collaborating with the team on feature delivery and code review.
+                    </p>
+                    <div class="exp-skills">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive UI</span>
+                    </div>
+                </div>
             </div>
 
         </div>
-
     </section>
 
 
+    <!-- Projects -->
     <section id="projects">
-
         <div class="container">
-
-            <h2 class="section-title">Projects</h2>
-
-
-            <div class="project-card">
-
-                <h3>♟ Personalized Feature Recommendation For SaaS Product</h3>
-
-                <p>
-                    Built a recommendation system by simulating 1200+ users and
-                    100K+ interactions to understand user behaviour.
-                    Implemented collaborative filtering for personalized recommendations.
-                </p>
-
-                <span>Python</span>
-                <span>Machine Learning</span>
-                <span>Scikit-learn</span>
-
+            <div class="section-header reveal">
+                <span class="section-tag">04 &mdash; Projects</span>
+                <h2 class="section-title">Things I've Built</h2>
             </div>
 
+            <div class="projects-grid">
 
-            <div class="project-card">
+                <a href="https://github.com/Nihelesh/SaaS-Feature-Recommendation-Experimentation" target="_blank" class="project-card reveal">
+                    <div class="project-num">01</div>
+                    <div class="project-icon">&#9876;</div>
+                    <h3>Personalized Feature Recommendation for SaaS</h3>
+                    <p>
+                        Simulated 1,200+ users and 100K+ interactions to model realistic usage patterns.
+                        Implemented collaborative filtering to surface relevant features, improving
+                        personalisation accuracy on held-out test sets.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span><span>Machine Learning</span><span>Scikit-learn</span><span>Collaborative Filtering</span>
+                    </div>
+                    <div class="project-link-hint"><i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i></div>
+                </a>
 
-                <h3>🌱 AI Powered Leaf Disease Detection System</h3>
+                <a href="https://github.com/Nihelesh/AI-Powered-Leaf-Disease-Detection-and-Smart-Advisory-System" target="_blank" class="project-card reveal">
+                    <div class="project-num">02</div>
+                    <div class="project-icon">&#127807;</div>
+                    <h3>AI Leaf Disease Detection System</h3>
+                    <p>
+                        Designed a dual-model pipeline combining YOLOv8 for real-time detection and DenseNet-121
+                        for classification across 37 plant disease classes. Achieved 95.8% accuracy with
+                        integrated crop-advisory output.
+                    </p>
+                    <div class="project-tags">
+                        <span>Deep Learning</span><span>YOLOv8</span><span>DenseNet-121</span><span>Python</span>
+                    </div>
+                    <div class="project-link-hint"><i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i></div>
+                </a>
 
-                <p>
-                    Developed a YOLOv8 + DenseNet-121 based AI system achieving
-                    95.8% accuracy across 37 plant disease classes with smart advisory.
-                </p>
-
-                <span>Deep Learning</span>
-                <span>YOLO</span>
-                <span>Python</span>
+                <a href="https://github.com/Nihelesh/Customer-Feedback-Analysis-Airbnb" target="_blank" class="project-card reveal">
+                    <div class="project-num">03</div>
+                    <div class="project-icon">&#128202;</div>
+                    <h3>Airbnb Guest Experience Risk Detection</h3>
+                    <p>
+                        Built an end-to-end NLP pipeline over 300K+ Airbnb reviews using sentiment analysis
+                        and topic modelling to identify customer dissatisfaction patterns and flag high-risk listings.
+                    </p>
+                    <div class="project-tags">
+                        <span>NLP</span><span>Sentiment Analysis</span><span>Pandas</span><span>Topic Modelling</span>
+                    </div>
+                    <div class="project-link-hint"><i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i></div>
+                </a>
 
             </div>
-
-
-
-            <div class="project-card">
-
-                <h3>📊 Airbnb Guest Experience Risk Detection</h3>
-
-                <p>
-                    Built an NLP pipeline on 300K+ reviews using sentiment analysis
-                    and topic modeling to identify customer dissatisfaction patterns.
-                </p>
-
-                <span>NLP</span>
-                <span>Pandas</span>
-                <span>Analytics</span>
-
-            </div>
-
         </div>
-
     </section>
 
 
-    <section id="contact">
-
-        <div class="container text-center">
-
-            <h2 class="section-title">Contact</h2>
-
-            <div class="socials">
-
-                <a href="mailto:niheleshmu@gmail.com">
-                    <i class="bi bi-envelope"></i>
-                </a>
-
-                <a href="https://github.com/Nihelesh">
-                    <i class="bi bi-github"></i>
-                </a>
-
-                <a href="#">
-                    <i class="bi bi-linkedin"></i>
-                </a>
-
+    <!-- Contact -->
+    <section id="contact" class="section-alt contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">05 &mdash; Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
             </div>
-
+            <div class="contact-content reveal">
+                <p class="contact-sub">
+                    Open to internships, full-time roles, and interesting projects.
+                    Drop a message or reach out on any platform.
+                </p>
+                <a href="mailto:niheleshmu@gmail.com" class="contact-email">
+                    niheleshmu@gmail.com <i class="bi bi-arrow-up-right"></i>
+                </a>
+                <div class="socials">
+                    <a href="mailto:niheleshmu@gmail.com" aria-label="Email">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+                    <a href="https://github.com/Nihelesh" target="_blank" aria-label="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
         </div>
-
     </section>
 
 
     <footer>
-        © 2026 Nihelesh M U
+        <div class="container">
+            <span>&copy; 2026 Nihelesh M U</span>
+            <span>Designed &amp; built by Nihelesh</span>
+        </div>
     </footer>
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar scroll effect
+        const nav = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // Typed role effect
+        const roles = ['Software Developer', 'AI / ML Engineer', 'Problem Solver'];
+        let ri = 0, ci = 0, deleting = false;
+        const el = document.getElementById('typed-role');
+        function type() {
+            const cur = roles[ri];
+            if (!deleting) {
+                el.textContent = cur.slice(0, ++ci);
+                if (ci === cur.length) { deleting = true; setTimeout(type, 1800); return; }
+            } else {
+                el.textContent = cur.slice(0, --ci);
+                if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
+            }
+            setTimeout(type, deleting ? 55 : 90);
+        }
+        type();
+
+        // Scroll reveal
+        const reveals = document.querySelectorAll('.reveal');
+        const obs = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+            });
+        }, { threshold: 0.1 });
+        reveals.forEach(r => obs.observe(r));
+
+        // Active nav link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let cur = '';
+            sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) cur = s.id; });
+            document.querySelectorAll('.nav-link').forEach(l => {
+                l.classList.toggle('active', l.getAttribute('href') === '#' + cur);
+            });
+        });
+    </script>
 
 </body>
-
 </html>
